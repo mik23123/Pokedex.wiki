@@ -5,6 +5,7 @@ dettaglio di un Pokémon
 All’avvio il programma deve trovarsi nel menu generale.
 Nel menu generale l’utente deve poter visualizzare l’elenco di tutti i Pokémon già scoperti (inizialmente nessuno). Nel menu generale l’utente deve poter selezionare un Pokémon tramite il suo identificativo numerico, compreso tra 1 e 155, per entrare nella schermata di dettaglio corrispondente.
 ---
+[!WARNING]
 Se l’utente entra nel dettaglio di un Pokémon non ancora scoperto, quel Pokémon deve essere segnato come scoperto nel momento in cui viene aperta la sua schermata di dettaglio.
 ---
 Nella schermata di dettaglio devono essere mostrate le informazioni del Pokémon selezionato. Dalla schermata di dettaglio l’utente deve poter tornare al menu generale tramite un comando dedicato. Dalla schermata di dettaglio l’utente deve poter passare al Pokémon scoperto successivo o precedente.
