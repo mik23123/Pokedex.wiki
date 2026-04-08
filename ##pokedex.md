@@ -1,4 +1,4 @@
-[Requisiti] (requisiti)
+[Requisiti](requisiti)
 
 [Responsabilità](responsabilità)
 
@@ -6,4 +6,4 @@
 
 [Funzionalità](funzionalità)
 
-[Sviluppi futuri] (sviluppi futuri)
+[Sviluppi futuri](sviluppi futuri)
