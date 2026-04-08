@@ -6,4 +6,4 @@
 
 [Funzionalità](funzionalità)
 
-[Sviluppi futuri](sviluppi futuri)
+[Sviluppifuturi](sviluppi futuri)
